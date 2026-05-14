@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+        "moduleResolution": "Bundler",
+        "paths": {
+            "@/*": [
+                "./src/*"
+            ]
+        }
+    }
+}

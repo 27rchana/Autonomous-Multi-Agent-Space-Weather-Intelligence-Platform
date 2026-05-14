@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+requests
+xgboost
+pandas
+scikit-learn
+joblib
+httpx
+python-multipart
+langgraph
+langchain
